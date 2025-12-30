@@ -1,0 +1,209 @@
+@import "react-calendar/dist/Calendar.css";
+@import "react-datetime-picker/dist/DateTimePicker.css";
+@import "react-clock/dist/Clock.css";
+
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.App {
+  min-height: 100vh;
+  background:black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 800px;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 12px;
+  box-shadow: 0 10px 50px rgb(128, 1, 1);
+}
+
+
+.welcome-message {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.welcome-message h2 {
+  color: #333;
+  font-size: 20px;
+  word-break: break-word;
+}
+.welcome-message h2 span {
+  color:rgb(97, 4, 4);
+}
+
+p {
+  margin: 12px 0 6px;
+  font-size: 16px;
+  color: #020202;
+}
+
+.required {
+  font-weight: 600;
+  color: #121111;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: rgb(97, 4, 4);
+}
+
+.react-datetime-picker {
+  width: 100%;
+}
+
+.react-datetime-picker__wrapper {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 3px;
+}
+
+hr {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid #eee;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+/* Bouton principal */
+button:first-of-type {
+  background:#404040;
+  color: #fff;
+
+}
+
+button:first-of-type:hover {
+  background: #676967;
+  transform: translateY(-2px);
+}
+
+/* Bouton Sign Out */
+button:last-of-type {
+  background: rgb(97, 4, 4);
+  color: #fff;
+}
+
+button:last-of-type:hover {
+  background: rgb(129, 2, 2);
+  transform: translateY(-2px);
+}
+
+.container > button {
+  background: rgb(97, 4, 4);
+  color: #fff;
+}
+
+.container > button:hover {
+  background: rgb(124, 2, 2);
+  transform: translateY(-2px);
+}
+/* DateTimePicker global */
+.react-datetime-picker {
+  width: 100%;
+}
+
+/* wrapper */
+.react-datetime-picker__wrapper {
+  display: flex;
+  align-items: center;
+  padding: 3px;
+  gap: 60px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* date + time inputs */
+.react-datetime-picker__inputGroup {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap; /* مهم */
+  gap: 1px;
+}
+
+/* كل input (day, month, year, hour, minute) */
+.react-datetime-picker__inputGroup__input {
+  min-width: auto;
+  font-size: 14px;
+}
+
+
+
+/* calendar & clear buttons */
+.react-datetime-picker__button {
+  padding:4px;
+}
+
+.react-datetime-picker__calendar-button svg,
+.react-datetime-picker__clear-button svg {
+  stroke: rgb(235, 223, 223);
+}
